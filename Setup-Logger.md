@@ -61,7 +61,7 @@ export { logger, apiLogger };
 > Pino is pre-installed with the project
 
 ```bash
-yarn add pino
+yarn add pino pino-pretty
 yarn add -D @types/pino
 ```
 
