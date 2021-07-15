@@ -69,7 +69,7 @@ Default configurations
 ```typescript
 import pino from 'pino';
 import { env } from '../env-helper';
-import { getResponseTime } from './utils
+import { getResponseTime } from './utils'
 
 import { Request, Response, NextFunction } from 'express';
 
