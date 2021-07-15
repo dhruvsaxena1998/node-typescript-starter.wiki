@@ -3,8 +3,8 @@
 
 Setup logger for the project.
 
-- Winston
-- Pino (pre-installed)
+- [Winston](https://github.com/dhruvsaxena1998/node-typescript-starter/wiki/Setup-Logger#winston)
+- [Pino](https://github.com/dhruvsaxena1998/node-typescript-starter/wiki/Setup-Logger#pino) (pre-installed)
 
 
 ## Winston
