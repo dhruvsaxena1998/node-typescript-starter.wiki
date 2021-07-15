@@ -7,7 +7,19 @@ Setup logger for the project.
 - [Pino](https://github.com/dhruvsaxena1998/node-typescript-starter/wiki/Setup-Logger#pino) (pre-installed)
 
 
-## Winston
+## FAQ
+
+#### Where to change?
+
+file-path: `src/helpers/logger/index.ts`
+
+#### Is there any pre-installed logger?
+
+Yes, Pino is pre-installed and pre-configured.
+
+
+## Installation
+### Winston
 
 Install winston logger
 
@@ -56,9 +68,9 @@ export { logger, apiLogger };
 
 ```
 
-## Pino
+### Pino
 
-> Pino is pre-installed with the project
+> Pino is pre-installed with the project, here's the default setup for it.
 
 ```bash
 yarn add pino pino-pretty
